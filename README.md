@@ -16,6 +16,11 @@
 
 - [可伸缩 AI 研发团队架构总纲](architecture/scalable-ai-team.md)：四职能同构内核、L0–L3 分形伸缩判据、横向外协专家模型与反模式清单
 
+### 可执行规则与角色契约
+
+- [全局 Agent 规则基线](rules/global-agents.md)：跨项目、跨工具复用的安全授权、核验、工程质量与灵活语言选型规则
+- [平台无关角色契约](rules/roles/README.md)：定界（Frame）、构建（Build）、挑刺（Challenge）与外协领域专家（Expert）的最小可执行契约模板
+
 ### 仓库治理
 
 - [仓库维护约束](AGENTS.md)
