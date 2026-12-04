@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & IDEs
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Local overrides & secrets
+.env
+.env.*
+*.local
+*.local.md
+*.secret
+scratch/
+tmp/
+
+# Tooling caches
+node_modules/
+.cache/
+*.log
