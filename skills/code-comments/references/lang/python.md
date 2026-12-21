@@ -3,7 +3,7 @@
 ## 注释符号与强约定
 
 - API 文档使用三引号 docstring（`"""..."""`），且必须是模块、类或函数体的**第一条语句**才会绑定到 `__doc__`；`#` 仅用于实现内的流程导航与行内陷阱注释。
-- **PEP 257 惯例覆盖标点偏好**：摘要行是句末带句号的完整句（英文惯用祈使语气，如 `"Return the weighted distribution."`）；多行 docstring 的结尾 `"""` 独占一行，单行 docstring 首尾引号同行。
+- **PEP 257 惯例覆盖标点偏好**：摘要行是句末带句号的精简完整句（英文惯用祈使语气，如 `"Distribute total across items by weight."`）；多行 docstring 的结尾 `"""` 独占一行，单行 docstring 首尾引号同行。
 - **风格三选一（项目内统一，不混用）**：
   - **Google 风格**：`Args:` / `Returns:` / `Raises:` 小节，可读性高、最常见；
   - **NumPy 风格**：`Parameters` 加下划线分隔，科学计算生态惯用；
@@ -12,9 +12,9 @@
 
 ## 域模型映射
 
-- **title 域** → 首行摘要句（PEP 257 summary line）
-- **description 域** → 摘要行空一行后的详细说明段落
-- **signature 域** → `Args:` / `Returns:` / `Raises:`（或所选风格的对应小节）
+- **title 域** → 首行精简摘要句（PEP 257 summary line）
+- **description 域** → 摘要行空一行后的简短说明或结构化分点列表
+- **signature 域** → `Args:` / `Returns:` / `Raises:`（按所选风格填写，仅在存在对应契约时列出）
 - **example 域** → `Examples:` 小节（`>>>` doctest 格式可被工具直接运行验证）
 
 ## 规范示例（Google 风格）
@@ -23,14 +23,17 @@
 def distribute(total: int, items: list[Item]) -> list[int]:
     """按权重把 total 分配到 items。
 
-    权重为 0 的项自动跳过；末项承担余量，保证总量守恒。
+    分配规则：
+    - 权重为 0 的项自动跳过
+    - 末项承担余量，保证总量守恒
+    - 结果顺序与输入列表一致
 
     Args:
         total: 待分配总量
         items: 目标项列表
 
     Returns:
-        顺序与输入一致的分配结果
+        各目标项对应的分配结果
 
     Raises:
         ValueError: 当 items 为空时
@@ -48,4 +51,4 @@ def distribute(total: int, items: list[Item]) -> list[int]:
 - PEP 257 Docstring Conventions：<https://peps.python.org/pep-0257/>
 - Google Python Style Guide 3.8：<https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings>
 - NumPy Docstring Standard：<https://numpydoc.readthedocs.io/en/latest/format.html>
-- 查证日期：2026-08
+- 查证日期：2026-12
