@@ -6,7 +6,7 @@
 
 | 角色契约 | 对应职能 | 核心定位 |
 | --- | --- | --- |
-| [frame.md](frame.md) | 定界（Frame） | 管 `Why / What / Done / Not-Doing`、前置摸底编排、审校范围分诊与争议熔断 |
+| [frame.md](frame.md) | 定界（Frame） | 管 `Why / What / Done / Not-Doing`、前置摸底、复杂交付意图核验、审校独立研判分诊与争议熔断 |
 | [build.md](build.md) | 构建（Build） | 独享 `How` 与主干代码写权、前置技术摸底、动手前提案与审校举证反驳 |
 | [challenge.md](challenge.md) | 挑刺（Challenge） | 独立只读审校、四级分层结论与限 1 轮定向复核 |
 | [expert.md](expert.md) | 外协领域专家（Expert） | 横向只读会诊、吸收深水排查噪音、输出最小诊断方案并沉淀活知识 |
