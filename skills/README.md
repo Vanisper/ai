@@ -18,7 +18,7 @@ npx skills add Vanisper/ai
 | 技能 | 定位与适用场景 |
 | --- | --- |
 | [git-workflow](git-workflow/SKILL.md) | 语义化分支、分支内渐进式原子提交、条件式 Conventional Commits、禁 AI 联合署名、合并策略与安全回滚（含按需加载参考文档） |
-| [code-comments](code-comments/SKILL.md) | 以目标读者理解成本与业务上下文为核心的注释取舍，反「命名万能 / 只写对外 API」教条，兼顾私有内部代码与公开发布库 |
+| [code-comments](code-comments/SKILL.md) | 以目标读者理解成本与业务上下文为核心的代码注释与 API 文档规范，兼顾私有内部代码与公开发布库，含测试可读性、结构化排版与 11 门分语言按需参考 |
 | [repo-docs](repo-docs/SKILL.md) | 项目仓库核心文档（`README`、`AGENTS.md`、架构与设计基线、路线图）的职责拆分、自包含可读性、原则弹性边界、按受众灵活选语言与脱敏红线 |
 | [forward-design-denoise](forward-design-denoise/SKILL.md) | 多轮开发收尾、重构与原型转正时的正向设计与代码去噪，清理返工痕迹与死代码并严禁误删正当业务/算法注释 |
 | [independent-review](independent-review/SKILL.md) | 独立只读四级代码审校（阻断 / 待确认 / 建议 / 通过确认）、反假阻断红线与限 1 轮定向复核熔断 |
