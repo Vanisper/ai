@@ -19,7 +19,7 @@
 ## 规范示例
 
 ```swift
-/// 按权重将总量分配到目标项。
+/// 按权重将总量分配到目标项
 ///
 /// 分配规则：
 /// - 权重为 0 的项自动跳过
@@ -27,10 +27,10 @@
 /// - 结果顺序与输入列表一致
 ///
 /// - Parameters:
-///   - total: 待分配总量，须大于或等于 0。
-///   - items: 目标项列表，不能为空。
-/// - Returns: 各目标项对应的分配结果。
-/// - Throws: 当 `items` 为空或 `total < 0` 时抛出 ``DistributionError/invalidInput``。
+///   - total: 待分配总量，须大于或等于 0
+///   - items: 目标项列表，不能为空
+/// - Returns: 各目标项对应的分配结果
+/// - Throws: 当 `items` 为空或 `total < 0` 时抛出 ``DistributionError/invalidInput``
 public func distribute(total: Int, items: [Item]) throws -> [Int] {
     // ...
 }

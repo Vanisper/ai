@@ -70,7 +70,7 @@ description: "以目标读者理解成本与业务上下文为核心的代码注
 
 按当前任务意图与项目语言按需加载，不必一次性全读：
 
-- 梳理 API 注释域模型、渲染空行折叠机制、注释层级（文件头 / API 块 / 区块 / 行内 / 字段下沉）、强语言惯例覆盖与可选标点偏好 → [references/structure-and-style.md](references/structure-and-style.md)
+- 梳理 API 注释域模型、渲染空行折叠机制、注释层级（文件头 / API 块 / 区块 / 行内 / 字段下沉）、语言级结构强约定与按自然语言区分的可选标点偏好 → [references/structure-and-style.md](references/structure-and-style.md)
 - 查阅具体语言的文档注释语法、标签选择、工具链实测与常见坑（可插拔，均对照公开官方规范核验，按项目语言读取对应文件）：
   - TypeScript / JavaScript（JSDoc / TSDoc / Vue / React）→ [references/lang/typescript.md](references/lang/typescript.md)
   - Java（Javadoc / `{@snippet}` / JDK 23 Markdown）→ [references/lang/java.md](references/lang/java.md)

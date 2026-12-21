@@ -16,7 +16,7 @@
 ## 规范示例
 
 ```csharp
-/// <summary>按权重把 total 分配到 items。</summary>
+/// <summary>按权重把 total 分配到 items</summary>
 /// <remarks>
 /// <para>分配规则：</para>
 /// <list type="bullet">
